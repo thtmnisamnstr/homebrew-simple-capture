@@ -1,6 +1,6 @@
 cask "simple-capture" do
-  version "0.1.0"
-  sha256 "b321f62423aad9a9cd4600f40398cd7ff33c8a55d89a5a99d7b8970f8c1e00fe"
+  version "0.1.1"
+  sha256 "79400a58773117f4d359446c3ef0b5a0f944c10519865331fd4c746c5ac3e45a"
 
   url "https://github.com/thtmnisamnstr/simple-capture/releases/download/v#{version}/simple-capture_#{version}_aarch64.dmg"
   name "simple-capture"
